@@ -59,6 +59,25 @@ class DatabaseUtil():
                 
         return schema_info_context 
     
+    
+    def execute_sql(self, query):
+        try:
+            connection = self.connection
+            cursor = self.connection.cursor
+            cursor.execute(query)
+            result = cursor.fetchall()
+            connection.commit
+            return str(result)
+        except Exception as e:
+            print(f"Error executing query: {e}")
+            return None
+        finally:
+            if cursor:
+                cursor.close()
+            if connection:
+                connection.close()
+            
+    
 # to check and see the created schema detaisl
 if __name__ == "__main__":
     obj = DatabaseUtil({
