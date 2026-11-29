@@ -1,0 +1,18 @@
+[project]
+name = "queryflow-orchestrator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Syed Hadi Arshad", email = "hadiarshad92@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-anthropic>=1.7.13",
+    "langchain-openai>=1.8.5",
+    "langgraph>=1.2.24",
+    "psycopg2-binary>=2.9.13",
+    "pydantic>=2.14.4",
+]
