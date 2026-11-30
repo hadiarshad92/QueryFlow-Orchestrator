@@ -82,7 +82,7 @@ def is_safe_sql(state: AgentSchema) -> AgentSchema:
     
     sql_query = state.generated_sql_query
     
-    llm = pick_llm("mdeium")
+    llm = pick_llm("medium")
     llm_judge = llm.with_structured_output(JudgeSchema)
     
     prompt = f"""
